@@ -58,5 +58,4 @@ module.exports={PORT:process.env.PORT}
 - `npx sequelize db:migerate` it will create a table into the database.
 - `npx sequelize db:migerate:undo`=> it will undo the latest changes done into the database not into the migeration files and models files.
 
-
-
+<!-- Documentation update -->
